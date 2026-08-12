@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Финальное испытание</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Стартовый экран -->
+  <div id="start-screen" class="screen active">
+    <div class="start-content">
+      <h1 class="start-title">ФИНАЛЬНОЕ ИСПЫТАНИЕ</h1>
+      <p class="start-hint">Нажмите пробел, чтобы начать</p>
+    </div>
+  </div>
+
+  <!-- Экран испытания -->
+  <div id="challenge-screen" class="screen">
+    <video id="challenge-video" src="video/challenge.mp4" playsinline></video>
+
+    <div id="message" class="message"></div>
+
+    <div id="code-area" class="code-area">
+      <div class="code-cells">
+        <div class="cell" data-index="0"></div>
+        <div class="cell" data-index="1"></div>
+        <div class="cell" data-index="2"></div>
+        <div class="cell" data-index="3"></div>
+      </div>
+      <button id="submit-btn" class="submit-btn" type="button" disabled>Новая жизнь</button>
+    </div>
+
+    <div id="flash" class="flash"></div>
+  </div>
+
+  <!-- Экран финала -->
+  <div id="success-screen" class="screen">
+    <video id="success-video" src="video/success.mp4" playsinline></video>
+    <div id="final-message" class="final-message"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
